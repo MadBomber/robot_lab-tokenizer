@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This is a temporary fork of [ankane/tokenizers-ruby](https://github.com/ankane/tokenizers-ruby). It exists only to support RobotLab robot testing with Ruby v4.1.0-preview2, and it will go away once the official `tokenizers` gem from ankane becomes available for that Ruby. Do not depend on it for anything else.
+
 # Tokenizers Ruby
 
 :slightly_smiling_face: Fast state-of-the-art [tokenizers](https://github.com/huggingface/tokenizers) for Ruby
